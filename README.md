@@ -12,7 +12,7 @@
 
   - 👋 Hi, I’m <b>Shubham Chaudhary</b> (@shubhamvishu)
 
-  - 👀 I’m currently working with <b>Amazon</b> Search team, Bangalore.
+  - 👀 I’m currently working with <b>Amazon Search team</b> in  Boston, MA.
 
 <!----- OUTDATED
  &nbsp; 
